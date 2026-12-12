@@ -1,0 +1,6 @@
+{
+  "name": "Oga's Kitchen",
+  "description": "Premium Nigerian restaurant online ordering, Night Kitchen scheduling, order tracking, and kitchen management for Oga's Kitchen in Calabar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
